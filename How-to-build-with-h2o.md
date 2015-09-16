@@ -1,11 +1,28 @@
 # How to build with h2o
 
+If you did't get h2o,you must get it.
+
 ```
-cd deps
-git clone 
+git clone https://github.com/h2o/h2o
+cd h2o/deps
 ```
 
-You get following errors.
+Then, you get mruby-mrmagick.
+
+```
+git clone https://github.com/kjunichi/mruby-mrmagick.git
+```
+
+Once we challenge build h2o.
+
+```bash
+cd ..
+mkdir build
+cd build
+cmake ..
+```
+
+But You get following errors.
 
 ```
 ```
