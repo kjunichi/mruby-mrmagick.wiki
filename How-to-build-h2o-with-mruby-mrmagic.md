@@ -1,4 +1,4 @@
-# How to build with h2o
+# How to build h2o with mruby-mrmagic
 
 ```
 git clone https://github.com/h2o/h2o
