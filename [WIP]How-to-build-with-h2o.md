@@ -1,7 +1,5 @@
 # How to build with h2o
 
-If you did't get h2o,you must get it.
-
 ```
 git clone https://github.com/h2o/h2o
 cd h2o/deps
@@ -192,24 +190,7 @@ make[2]: *** [h2o] Error 1
 make[1]: *** [CMakeFiles/h2o.dir/all] Error 2
 make: *** [all] Error 2
 ```
-
-Then,you find *.cxx.o　files.
-
-```
-
-```
-
-You'll get following files.
-
-```
-```
-
-then erase .o file which same file name except extention.
-
-```
-```
-
-finaly edit CMakeFiles/h2o.dir/link.txt
+Edit CMakeFiles/h2o.dir/link.txt
 
 this part
 
@@ -220,8 +201,9 @@ this part
 to
 
 ```
--lm -lc++ /usr/lib/libz.dylib
+-lm -lc++ -L/usr/local/Cellar/imagemagick/6.9.1-10/lib -lMagick++-6.Q16 -lMagickWand-6.Q16 -lMagickCore-6.Q16 /usr/lib/libz.dylib
 ```
+you add libc++,and you should write libraries what "Magick++-config --ldflags --libs" says.
 
-this operation means that you add libc++ library to linker program.
+
 
