@@ -2,7 +2,7 @@ Welcome to the mruby-mrmagick wiki!
 
 # TODO
 
-- auto_orient
+- gif animation
 
 # related link
 
