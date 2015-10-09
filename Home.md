@@ -2,8 +2,10 @@ Welcome to the mruby-mrmagick wiki!
 
 # TODO
 
+
 - [ ] trim 
 - [ ] page
+- [ ] roll
 - [ ] page with Rect option
 
 - [x] gif animation
