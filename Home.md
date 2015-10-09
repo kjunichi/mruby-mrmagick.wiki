@@ -1,7 +1,10 @@
 Welcome to the mruby-mrmagick wiki!
 
 # TODO
+
 - [ ] trim 
+- [ ] page
+- [ ] page with Rect option
 
 - [x] gif animation
 
