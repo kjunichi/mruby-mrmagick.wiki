@@ -1,8 +1,9 @@
 Welcome to the mruby-mrmagick wiki!
 
 # TODO
+- [ ] trim 
 
-- gif animation
+- [x] gif animation
 
 # related link
 
