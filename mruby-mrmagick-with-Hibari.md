@@ -16,6 +16,11 @@ end
 
 HelloApp.new.run
 ```
+# If you are using H2O with default settings
+
+```
+https://127.0.0.1:8081/a?p=3
+```
 
 # Link
 
