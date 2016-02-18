@@ -9,6 +9,10 @@ cp ../mruby-mrmagick/docker/* .
 
 ## Write your main code
 
+edit mrblib/mrmagickapp.rb
+
+for example:
+
 ```rb:mrmagickapp.rb
 def __main__(argv)
 srcImagePath = argv[1]
