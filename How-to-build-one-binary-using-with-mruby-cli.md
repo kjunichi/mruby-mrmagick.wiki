@@ -54,3 +54,13 @@ docker-compose run compile
 
 It takes two or three hours...
 
+```bash
+find  mruby/build |grep bin/mrmagickapp
+mruby/build/host/bin/mrmagickapp
+mruby/build/i386-apple-darwin14/bin/mrmagickapp
+mruby/build/i686-pc-linux-gnu/bin/mrmagickapp
+mruby/build/i686-w64-mingw32/bin/mrmagickapp.exe
+mruby/build/x86_64-apple-darwin14/bin/mrmagickapp
+mruby/build/x86_64-pc-linux-gnu/bin/mrmagickapp
+mruby/build/x86_64-w64-mingw32/bin/mrmagickapp.exe
+```
