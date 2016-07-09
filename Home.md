@@ -10,6 +10,10 @@ Welcome to the mruby-mrmagick wiki!
 
 - [x] gif animation
 
+# -define jpeg:size
+
+- http://blog.awm.jp/2016/01/08/jpeghint/
+
 # related link
 
 - http://www.imagemagick.org/discourse-server/viewtopic.php?t=14781
