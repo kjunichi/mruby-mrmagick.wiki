@@ -10,4 +10,7 @@ convert -fuzz 50% -trim b.png b-out2.png
 
 ```
 
+### RMagick API
+
 - https://rmagick.github.io/image3.html#trim
+- https://rmagick.github.io/imageattrs.html#fuzz
