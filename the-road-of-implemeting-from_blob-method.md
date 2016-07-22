@@ -16,3 +16,7 @@ pngImage.from_blob(ppmImage)
 - memory leaking
 - blob's hit
  - size,formats,etc.
+
+# Link
+
+- http://www.xmisao.com/2013/12/27/onmemory-image-manipulation-with-rmagick.html
