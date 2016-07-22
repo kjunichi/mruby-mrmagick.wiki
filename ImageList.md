@@ -13,3 +13,7 @@
 ## @cmd
 
 ## @frames
+
+# methods
+
+- [ImageList#write]()
