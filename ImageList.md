@@ -16,4 +16,5 @@
 
 # methods
 
-- [ImageList#write]()
+- [ImageList#write](https://github.com/kjunichi/mruby-mrmagick/wiki/ImageList%23write)
+- [ImageList#createVirtualImageList](https://github.com/kjunichi/mruby-mrmagick/wiki/ImageList%23createVirtualImageList)
