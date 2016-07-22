@@ -15,4 +15,4 @@ pngImage.from_blob(ppmImage)
 - rate biding implementation
 - memory leaking
 - blob's hit
- - size,colors,etc.
+ - size,formats,etc.
