@@ -13,5 +13,5 @@ ImageListにImageListを追加する
 
 - [ImageList#write]()
 - [ImageList]()
-
+- [mrubyで簡単に回転画像が生成出来るコマンドを作ろうとしている - non vorrei lavorare](http://abrakatabura.hatenablog.com/entry/2015/10/08/073442)
 
